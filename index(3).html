@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>X 1 OFFICIAL</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:#070a12;color:#f4f6fb;
+  font-family:Arial,Helvetica,sans-serif;font-size:14px;
+}
+.top{
+  background:linear-gradient(90deg,#151b42,#28133d);
+  border-bottom:1px solid #171b2b;text-align:center;padding:13px 10px 12px;
+}
+.top h1{margin:0;color:#ffd13b;font-size:19px;font-weight:800}
+.top p{margin:5px 0 0;color:#aeb4c4;font-size:10px}
+.wrap{width:min(638px,calc(100% - 24px));margin:11px auto 30px}
+.hero,.panel,.card{
+  background:#111521;border:1px solid #202638;border-radius:12px;
+  box-shadow:0 5px 18px rgba(0,0,0,.12);
+}
+.hero{
+  padding:16px;margin-bottom:10px;
+  background:linear-gradient(110deg,#111521,#1d1530);
+}
+.hero h2{margin:0 0 7px;font-size:18px}
+.hero p{margin:0;color:#aeb4c4;font-size:11px;line-height:1.5}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.card{padding:13px;min-height:151px}
+.card h3{margin:0 0 6px;font-size:15px}
+.card p{margin:0;color:#aeb4c4;font-size:10px;line-height:1.45;min-height:31px}
+.icon{font-size:19px;margin-bottom:4px}
+.btn{
+  display:block;width:100%;border:0;border-radius:9px;
+  background:#ffd13b;color:#111;text-decoration:none;
+  text-align:center;padding:8px 6px;margin-top:13px;font-size:11px;
+  cursor:pointer;font-weight:500;
+}
+.btn:hover{filter:brightness(1.05)}
+.footer{text-align:center;color:#687083;font-size:9px;margin:30px 0}
+.page{display:none}
+.page.active{display:block}
+.detail{
+  padding:12px 14px;
+}
+.detail h2{color:#ffd13b;font-size:15px;margin:0 0 10px}
+.problem{
+  border:1px solid #202638;border-radius:9px;padding:9px;margin:6px 0;
+  background:#10141f;
+}
+.problem h3{margin:0 0 3px;font-size:14px}
+.problem p{margin:0;color:#b7bdca;font-size:11px;line-height:1.5}
+.back{
+  background:#222b40;color:#fff;border:0;width:100%;border-radius:8px;
+  padding:9px;margin-top:10px;cursor:pointer;font-size:11px;
+}
+.leader{
+  padding:14px;
+}
+.leader h2{margin:0;color:#ffd13b;font-size:15px}
+.note{text-align:center;color:#aeb4c4;font-size:10px;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:11px}
+th,td{padding:10px 7px;border-bottom:1px solid #202638;text-align:left}
+th{color:#ffd13b}
+.small{font-size:10px;color:#7e879a}
+@media(max-width:480px){
+ .wrap{width:calc(100% - 22px)}
+ .grid{gap:6px}
+ .card{padding:11px;min-height:145px}
+ .card h3{font-size:14px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <h1>🔥 X 1 OFFICIAL 🔥</h1>
+  <p>Free Fire Community • Tips • Events • Gaming</p>
+</header>
+
+<main class="wrap">
+
+  <!-- HOME -->
+  <section id="home" class="page active">
+    <div class="hero">
+      <h2>Welcome, Gamer! 🎮</h2>
+      <p>One place for Free Fire players — guides, events, sensitivity, tournaments and community updates.</p>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <div class="icon">🔥</div>
+        <h3>FF 2022 Problem Solution</h3>
+        <p>Common FF 2022 problems and troubleshooting steps.</p>
+        <button class="btn" onclick="showPage('problems')">Open</button>
+      </article>
+
+      <article class="card">
+        <div class="icon">💬</div>
+        <h3>Problem Solution Chat</h3>
+        <p>Common Free Fire problems and troubleshooting help.</p>
+        <button class="btn" onclick="chat()">Open Chat</button>
+      </article>
+
+      <article class="card">
+        <div class="icon">📰</div>
+        <h3>Updates & Events</h3>
+        <p>New events and game announcements.</p>
+        <button class="btn" onclick="updates()">Open</button>
+      </article>
+
+      <article class="card">
+        <div class="icon">🎁</div>
+        <h3>FF Colorful Name Code</h3>
+        <p>Free Fire colorful name and color code collection.</p>
+        <button class="btn" onclick="names()">Check</button>
+      </article>
+
+      <article class="card">
+        <div class="icon">💬</div>
+        <h3>Discord Community</h3>
+        <p>Join the X 1 OFFICIAL Discord community.</p>
+        <a class="btn" href="https://discord.com/" target="_blank">💬 Join Discord</a>
+      </article>
+
+      <article class="card">
+        <div class="icon">📊</div>
+        <h3>Leaderboard</h3>
+        <p>Community player rankings.</p>
+        <button class="btn" onclick="showPage('leaderboard')">View</button>
+      </article>
+
+      <article class="card">
+        <div class="icon">🎯</div>
+        <h3>Sensitivity & HUD</h3>
+        <p>Sample sensitivity and HUD settings.</p>
+        <button class="btn" onclick="sensitivity()">Open</button>
+      </article>
+
+      <article class="card">
+        <div class="icon">📢</div>
+        <h3>Community</h3>
+        <p>WhatsApp and YouTube community.</p>
+        <button class="btn" onclick="community()">Join</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- PROBLEMS -->
+  <section id="problems" class="page">
+    <div class="panel detail">
+      <h2>🛠️ FF 2022 Problem Solution</h2>
+
+      <div class="problem">
+        <h3>⬛ Black Screen Problem</h3>
+        <p><b>Possible cause:</b> Missing permissions, blocked access, corrupted files, or app compatibility issue.<br>
+        <b>Solution:</b> Check Android app permissions, storage access, restart the game, and make sure the game files are complete and from a trusted source.</p>
+      </div>
+
+      <div class="problem">
+        <h3>↩️ Auto Back / App Closing Problem</h3>
+        <p><b>Possible cause:</b> An incompatible app build or architecture can cause crashes on newer Android versions.<br>
+        <b>Solution:</b> Use a version officially compatible with your device and keep Android and the game updated.</p>
+      </div>
+
+      <div class="problem">
+        <h3>🌐 Network Problem</h3>
+        <p><b>Possible cause:</b> Weak internet, DNS problems, server downtime, or blocked network access.<br>
+        <b>Solution:</b> Test Wi-Fi/mobile data, restart your connection, and check whether the game servers are online.</p>
+      </div>
+
+      <div class="problem">
+        <h3>💥 Game Crash / Force Close</h3>
+        <p><b>Solution:</b> Restart the device, close background apps, clear the app cache, keep enough free storage available, and install the latest compatible official version.</p>
+      </div>
+
+      <div class="problem">
+        <h3>📶 High Ping / Lag Spikes</h3>
+        <p><b>Possible cause:</b> Unstable Wi-Fi/mobile data, background downloads, or a busy network.<br>
+        <b>Solution:</b> Test your connection, stop background downloads, restart the router/mobile connection, and choose the nearest available game server.</p>
+      </div>
+
+      <div class="problem">
+        <h3>🔊 Sound Problem</h3>
+        <p><b>Solution:</b> Check media volume, Bluetooth/audio output, in-game sound settings, and Android app permissions. Restart the game after changing audio settings.</p>
+      </div>
+
+      <button class="back" onclick="showPage('home')">← Back to Home</button>
+    </div>
+  </section>
+
+  <!-- LEADERBOARD -->
+  <section id="leaderboard" class="page">
+    <div class="panel leader">
+      <h2>📊 VIP Leaderboard</h2>
+      <div class="note">🟢 Top online players and their live Free Fire points — X 1 OFFICIAL</div>
+      <table>
+        <thead><tr><th>#</th><th>Player</th><th>Points</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>X1 KING</td><td>9,850</td></tr>
+          <tr><td>2</td><td>X1 RUSHER</td><td>8,920</td></tr>
+          <tr><td>3</td><td>X1 PRO</td><td>8,410</td></tr>
+          <tr><td>4</td><td>X1 LEGEND</td><td>7,980</td></tr>
+        </tbody>
+      </table>
+      <button class="back" onclick="showPage('home')">← Back to Home</button>
+    </div>
+  </section>
+
+  <div class="footer">© 2026 X 1 OFFICIAL • Fan/Community Website</div>
+</main>
+
+<script>
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function chat(){alert("Chat section coming soon.");}
+function updates(){alert("Updates & Events section coming soon.");}
+function names(){alert("Colorful Name Codes section coming soon.");}
+function sensitivity(){alert("Sensitivity & HUD section coming soon.");}
+function community(){alert("Community links can be added here.");}
+</script>
+
+</body>
+</html>
